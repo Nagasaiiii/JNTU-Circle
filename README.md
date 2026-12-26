@@ -64,4 +64,6 @@ Add screenshots in `/screenshots`
 - **Bandi Bharath**
 - **Nagasai G**
 
-My contribution: (I will fill this in)
+**My contribution (Nagasai G):** I am developer of JNTU Circle.
+
+Built as a team project with the full commit history preserved.
