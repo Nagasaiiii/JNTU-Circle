@@ -60,8 +60,8 @@ Add screenshots in `/screenshots`
 
 ## Team
 
-- `bandijaswanthreddy345-beep`
-- `Bandi Bharath`
-- `Nagasaiiii` (Nagasai G)
+- **Jaswanth** (Team Leader)
+- **Bandi Bharath**
+- **Nagasai G**
 
 My contribution: (I will fill this in)

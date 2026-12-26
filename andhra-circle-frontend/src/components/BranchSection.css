@@ -165,22 +165,22 @@
   object-position: center;
   pointer-events: none;
   image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
   image-rendering: auto;
-  transform: translateZ(0);
   -webkit-backface-visibility: hidden;
   backface-visibility: hidden;
-  filter: contrast(1.1) saturate(1.15) brightness(1.04);
+  filter: contrast(1.08) saturate(1.15) brightness(1.04);
   transition: opacity 0.5s ease, filter 0.5s ease;
 }
 
 .branch-3d-card.is-center .branch-card-img {
   opacity: 1;
-  filter: contrast(1.12) saturate(1.18) brightness(1.08);
+  filter: contrast(1.12) saturate(1.18) brightness(1.06);
 }
 
 .branch-3d-card:not(.is-center) .branch-card-img {
   opacity: 0.92;
-  filter: contrast(1.08) saturate(1.1) brightness(0.98);
+  filter: contrast(1.06) saturate(1.08) brightness(0.96);
 }
 
 /* Dark Gradient Overlay for legibility while keeping visual vibrancy */
@@ -194,10 +194,10 @@
 .branch-3d-card.is-center .branch-card-overlay {
   background: linear-gradient(
     to top,
-    rgba(9, 11, 16, 0.94) 0%,
-    rgba(9, 11, 16, 0.58) 28%,
-    rgba(9, 11, 16, 0.12) 55%,
-    rgba(9, 11, 16, 0) 70%,
+    rgba(6, 8, 12, 0.94) 0%,
+    rgba(6, 8, 12, 0.62) 24%,
+    rgba(6, 8, 12, 0.16) 42%,
+    rgba(6, 8, 12, 0) 58%,
     transparent 100%
   );
 }
@@ -205,9 +205,9 @@
 .branch-3d-card:not(.is-center) .branch-card-overlay {
   background: linear-gradient(
     to top,
-    rgba(9, 11, 16, 0.92) 0%,
-    rgba(9, 11, 16, 0.55) 45%,
-    rgba(9, 11, 16, 0.1) 80%,
+    rgba(6, 8, 12, 0.92) 0%,
+    rgba(6, 8, 12, 0.52) 36%,
+    rgba(6, 8, 12, 0.1) 60%,
     transparent 100%
   );
 }
