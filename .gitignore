@@ -1,5 +1,9 @@
 node_modules
 .env
+.env.*
+!.env.example
+__pycache__/
+uploads/
 andhra-circle-backend/uploads/
 dist
 dist-ssr
